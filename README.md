@@ -53,5 +53,5 @@ Save and re-run `python tradingstrategy.py`.
 - The script is single-position: it will not open a new position while one is already held.
 
 **Suggested next steps**
-- Add command-line arguments to `task1.py` to pass symbol and dates without editing the file.
+- Add command-line arguments to `tradingstrategy.py` to pass symbol and dates without editing the file.
 - Save trade logs to CSV for further analysis.
